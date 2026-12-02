@@ -27,9 +27,6 @@
             <label for="name">Name:</label>
             <input type="text" id="name" name="name">
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-
             <label for="phone">Phone Number:</label>
             <input type="tel" id="phone" name="phone">
 
@@ -37,6 +34,12 @@
             <textarea id="message" name="message"></textarea>
 
             <button type="submit">Submit</button>
+
+
+           <label for="email">Enter your email:</label>
+           <input type="email" id="email" name="email" placeholder="Lucassnow@email.com" >
+        <input type="submit" value="Submit">
+
         </form>
 
     </main>
