@@ -11,7 +11,7 @@
 <body>
 
     <header>
-        <h1>Contact page</h1>
+        <h1>Contact</h1>
 
         <nav>
             <a href="index.html">Home</a>
@@ -44,4 +44,3 @@
 
 </body>
 </html>
-
