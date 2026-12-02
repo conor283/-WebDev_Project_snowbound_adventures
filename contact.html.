@@ -24,8 +24,8 @@
         <h2>Get in Touch</h2>
 
         <form>
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name">
+            <label for="full name">Name:</label>
+            <input type="text" id="full name" name="full name">
 
             <label for="phone">Phone Number:</label>
             <input type="tel" id="phone" name="phone">
